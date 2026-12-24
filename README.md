@@ -111,7 +111,7 @@ Eksperimen pada notebook dijalankan di **Google Colaboratory** dengan spesifikas
 ### Opsi 2: Lokal (Python / VS Code / Jupyter)
 1. Clone repositori:
 ```bash
-git clone https://github.com/sitifayzakamila-ai/pa-cv-kel12-P2-proyek1-RicelLeafDiseases.git
+git clone https://github.com/sitifayzakamila/pa-cv-kel12-P2-proyek1-RicelLeafDiseases.git
 cd pa-cv-kel12-P2-proyek1-RicelLeafDiseases
 ```
 2. Install dependensi:
