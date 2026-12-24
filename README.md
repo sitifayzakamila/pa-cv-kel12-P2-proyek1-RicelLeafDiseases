@@ -82,7 +82,6 @@ Seluruh citra diseragamkan ke dimensi **96 × 288 piksel** dengan mempertahankan
 .
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── Kel_12_Viskom_proyek_1_Eksperimen.ipynb
 └── data/
     └── README.md
@@ -124,7 +123,7 @@ pip install -r requirements.txt
 
 ## Tautan Penting Proyek
 
-* **Google Colab Notebook:** [Notebook_Kel12_P2_Topik1](https://colab.research.google.com/drive/1A2miT1bZgcKY68ON41PPouaXxT1LuQW3?usp=sharing)
-* **Laporan Akhir:** [CV Laporan Akhir Kelompok 12](https://drive.google.com/file/d/1N1NS62CbtJR3GizBKq3fx8Sd0vEOpfc7/view?usp=sharing)
+- **Google Colab Notebook:** [Notebook_Kel12_P2_Topik1](https://colab.research.google.com/drive/1A2miT1bZgcKY68ON41PPouaXxT1LuQW3?usp=sharing)
+- **Laporan Akhir:** [CV Laporan Akhir Kelompok 12](https://drive.google.com/file/d/1N1NS62CbtJR3GizBKq3fx8Sd0vEOpfc7/view?usp=sharing)
 - **Slide Presentasi:** [Slide Presentasi Kelompok 12](https://drive.google.com/file/d/157PYQD5xujl8Qic7qrV-MgQmINy7AK0w/view?usp=sharing)
 - **Video Presentasi (10 Menit):** [Video Presentasi Kelompok 12](https://drive.google.com/file/d/1i3Z4UqoWwPzFW7GJxzsBcYiP_1N32mi_/view?usp=drivesdk)
