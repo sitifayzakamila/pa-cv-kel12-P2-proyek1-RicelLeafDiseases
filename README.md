@@ -1,7 +1,7 @@
 # Perbandingan CNN dan SVM untuk Klasifikasi Penyakit Daun Padi
 
 Proyek Akhir Mata Kuliah **Visi Komputer**  
-Program Studi Kecerdasan Buatan, Sekolah Sains Data, Matematika dan Informatika (SSDMI)  
+Program Studi Kecerdasan Buatan, Sekolah Sains Data, Matematika dan Informatika (SSMI)  
 **IPB University — 2026/2027**
 
 ---
