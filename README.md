@@ -111,8 +111,8 @@ Eksperimen pada notebook dijalankan di **Google Colaboratory** dengan spesifikas
 ### Opsi 2: Lokal (Python / VS Code / Jupyter)
 1. Clone repositori:
    ```bash
-   git clone https://github.com/USERNAME/NAMA-REPO.git
-   cd NAMA-REPO
+   git clone https://github.com/sitifayzakamila-ai/pa-ml-kel12-P2-proyek1-RicelLeafDiseases.git
+cd pa-ml-kel12-P2-proyek1-RicelLeafDiseases
    ```
 2. Install dependensi:
    ```bash
@@ -125,6 +125,6 @@ Eksperimen pada notebook dijalankan di **Google Colaboratory** dengan spesifikas
 ## Tautan Penting Proyek
 
 * **Google Colab Notebook:** [Notebook_Kel12_P2_Topik1](https://colab.research.google.com/drive/1A2miT1bZgcKY68ON41PPouaXxT1LuQW3?usp=sharing)
-* **Laporan Akhir:** [CV Laporan Akhir Kelompok 12](https://docs.google.com/document/d/1meF8QE5X09O2TFc8s4SbP_909H9UOzBLI9GV9fuf2Xs/edit?usp=sharing)
-* **Slide Presentasi:** `[ISI_LINK_SLIDE_PRESENTASI]`
-* **Video Presentasi (10 Menit):** `[ISI_LINK_VIDEO_PRESENTASI]`
+* **Laporan Akhir:** [CV Laporan Akhir Kelompok 12](https://drive.google.com/file/d/1N1NS62CbtJR3GizBKq3fx8Sd0vEOpfc7/view?usp=sharing)
+* **Slide Presentasi:** `[https://drive.google.com/file/d/157PYQD5xujl8Qic7qrV-MgQmINy7AK0w/view?usp=sharing]`
+* **Video Presentasi (10 Menit):** `[https://drive.google.com/file/d/1i3Z4UqoWwPzFW7GJxzsBcYiP_1N32mi_/view?usp=drivesdk]`
