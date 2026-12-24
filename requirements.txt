@@ -1,0 +1,9 @@
+opencv-python
+scikit-image
+numpy
+pandas
+matplotlib
+Pillow
+requests
+scikit-learn
+tensorflow
