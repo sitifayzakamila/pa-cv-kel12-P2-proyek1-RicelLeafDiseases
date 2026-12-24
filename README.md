@@ -110,14 +110,14 @@ Eksperimen pada notebook dijalankan di **Google Colaboratory** dengan spesifikas
 
 ### Opsi 2: Lokal (Python / VS Code / Jupyter)
 1. Clone repositori:
-   ```bash
-   git clone https://github.com/sitifayzakamila-ai/pa-ml-kel12-P2-proyek1-RicelLeafDiseases.git
+```bash
+git clone https://github.com/sitifayzakamila-ai/pa-ml-kel12-P2-proyek1-RicelLeafDiseases.git
 cd pa-ml-kel12-P2-proyek1-RicelLeafDiseases
-   ```
+```
 2. Install dependensi:
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 3. Pada sel pertama notebook, ubah `zip_path` dan `extract_path` dari `/content/...` ke direktori lokal (misalnya `data/rice_leaf_diseases.zip` dan `data/rice_leaf_diseases`), lalu jalankan seluruh sel secara berurutan.
 
 ---
@@ -126,5 +126,5 @@ cd pa-ml-kel12-P2-proyek1-RicelLeafDiseases
 
 * **Google Colab Notebook:** [Notebook_Kel12_P2_Topik1](https://colab.research.google.com/drive/1A2miT1bZgcKY68ON41PPouaXxT1LuQW3?usp=sharing)
 * **Laporan Akhir:** [CV Laporan Akhir Kelompok 12](https://drive.google.com/file/d/1N1NS62CbtJR3GizBKq3fx8Sd0vEOpfc7/view?usp=sharing)
-* **Slide Presentasi:** `[https://drive.google.com/file/d/157PYQD5xujl8Qic7qrV-MgQmINy7AK0w/view?usp=sharing]`
-* **Video Presentasi (10 Menit):** `[https://drive.google.com/file/d/1i3Z4UqoWwPzFW7GJxzsBcYiP_1N32mi_/view?usp=drivesdk]`
+- **Slide Presentasi:** [Slide Presentasi Kelompok 12](https://drive.google.com/file/d/157PYQD5xujl8Qic7qrV-MgQmINy7AK0w/view?usp=sharing)
+- **Video Presentasi (10 Menit):** [Video Presentasi Kelompok 12](https://drive.google.com/file/d/1i3Z4UqoWwPzFW7GJxzsBcYiP_1N32mi_/view?usp=drivesdk)
